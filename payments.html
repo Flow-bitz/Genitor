@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+    <title>Payments | Genitor</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="dashboard-logo">Genitor<span>.</span></a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">JD</div>
+            <div>
+                <h3>John Doe</h3>
+                <p>Customer Account</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="customer-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="book-service.html" class="sidebar-link">
+                            <span>＋</span> Book a Service
+                        </a>
+
+                        <a href="my-requests.html" class="sidebar-link">
+                            <span>▤</span> My Requests
+                        </a>
+
+                        <a href="track-job.html" class="sidebar-link">
+                            <span>◷</span> Track a Job
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="payments.html" class="sidebar-link active">
+                            <span>▣</span> Payments
+                        </a>
+
+                        <a href="profile-settings.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link"><span>↪</span>Back to Website</a>
+            <a href="auth.html" class="sidebar-link logout-link"><span>⇥</span>Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>Payments</h2>
+                <p>Manage and review your service payments.</p>
+            </div>
+
+            <div class="header-actions">
+                <button class="notification-btn" aria-label="Notifications">♧<span></span></button>
+
+                <div class="header-user">
+                    <div class="profile-avatar small-avatar">JD</div>
+                    <span>John Doe</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <!-- Page Heading -->
+            <div class="payments-heading">
+                <div>
+                    <h2>Payment Overview</h2>
+                    <p>Keep track of your transactions and service expenses.</p>
+                </div>
+            </div>
+
+            <!-- Payment Statistics -->
+            <div class="stats-grid payment-stats">
+
+                <div class="stat-card">
+                    <div class="stat-icon">₦</div>
+                    <p>Total Paid</p>
+                    <h2>₦85,000</h2>
+                    <span>Successfully paid</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">◷</div>
+                    <p>Pending Payments</p>
+                    <h2>₦15,000</h2>
+                    <span>Awaiting payment</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">✓</div>
+                    <p>Successful Transactions</p>
+                    <h2>08</h2>
+                    <span>Completed payments</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">▤</div>
+                    <p>Total Transactions</p>
+                    <h2>09</h2>
+                    <span>All payment records</span>
+                </div>
+
+            </div>
+
+            <!-- Transaction History -->
+            <div class="dashboard-section payments-table-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Transaction History</h2>
+                        <p>Review your recent service payments.</p>
+                    </div>
+                </div>
+
+                <!-- Payment Filters -->
+                <div class="payment-filters">
+                    <button class="payment-filter-btn active" data-filter="all">All Transactions</button>
+                    <button class="payment-filter-btn" data-filter="successful">Successful</button>
+                    <button class="payment-filter-btn" data-filter="pending">Pending</button>
+                    <button class="payment-filter-btn" data-filter="failed">Failed</button>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Service</th>
+                                <th>Date</th>
+                                <th>Payment Method</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr data-payment-status="successful">
+                                <td>#PAY-0012</td>
+                                <td>House Cleaning</td>
+                                <td>08 Dec 2026</td>
+                                <td>Bank Transfer</td>
+                                <td>₦20,000</td>
+                                <td><span class="payment-status successful">Successful</span></td>
+                                <td><a href="#" class="payment-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-payment-status="successful">
+                                <td>#PAY-0011</td>
+                                <td>Electrical Repair</td>
+                                <td>05 Dec 2026</td>
+                                <td>Debit Card</td>
+                                <td>₦12,000</td>
+                                <td><span class="payment-status successful">Successful</span></td>
+                                <td><a href="#" class="payment-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-payment-status="pending">
+                                <td>#PAY-0010</td>
+                                <td>Plumbing</td>
+                                <td>10 Dec 2026</td>
+                                <td>Bank Transfer</td>
+                                <td>₦15,000</td>
+                                <td><span class="payment-status pending">Pending</span></td>
+                                <td><a href="#" class="payment-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-payment-status="failed">
+                                <td>#PAY-0009</td>
+                                <td>Carpentry</td>
+                                <td>02 Dec 2026</td>
+                                <td>Debit Card</td>
+                                <td>₦25,000</td>
+                                <td><span class="payment-status failed">Failed</span></td>
+                                <td><a href="#" class="payment-view-btn">View</a></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/payments.js"></script>
+</body>
+</html>

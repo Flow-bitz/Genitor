@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+    <title>Book a Service | Genitor</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <a href="index.html" class="dashboard-logo">Genitor<span>.</span></a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">JD</div>
+                <div>
+                    <h3>John Doe</h3>
+                    <p>Customer Account</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="customer-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="book-service.html" class="sidebar-link active">
+                            <span>＋</span> Book a Service
+                        </a>
+
+                        <a href="my-requests.html" class="sidebar-link">
+                            <span>▤</span> My Requests
+                        </a>
+
+                        <a href="track-job.html" class="sidebar-link">
+                            <span>◷</span> Track a Job
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="payments.html" class="sidebar-link">
+                            <span>▣</span> Payments
+                        </a>
+
+                        <a href="profile-settings.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link"><span>↪</span>Back to Website</a>
+                <a href="auth.html" class="sidebar-link logout-link"><span>⇥</span>Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Book a Service</h2>
+                    <p>Tell us what you need. We'll help you find the right professional.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="notification-btn" aria-label="Notifications">♧<span></span></button>
+                    <div class="header-user">
+                        <div class="profile-avatar small-avatar">JD</div>
+                        <span>John Doe</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="dashboard-content">
+
+                <div class="dashboard-section booking-intro">
+                    <h2>What service do you need?</h2>
+                    <p>Complete the form below to submit your service request.</p>
+                </div>
+
+                <div class="dashboard-section booking-form-section">
+
+                    <form id="booking-form">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service-category">Service Category</label>
+                                <select id="service-category" required>
+                                    <option value="" disabled selected hidden>Select a service</option>
+                                    <option>Plumbing</option>
+                                    <option>Electrical Services</option>
+                                    <option>Cleaning</option>
+                                    <option>Carpentry</option>
+                                    <option>Laundry</option>
+                                    <option>Painting</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-title">Service Title</label>
+                                <input type="text" id="service-title"
+                                    placeholder="e.g. Fix a leaking kitchen pipe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service-description">Describe the Problem or Service Needed</label>
+                            <textarea id="service-description" rows="5"
+                                placeholder="Provide details about the work you need done..."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service-location">Service Location</label>
+                                <input type="text" id="service-location"
+                                    placeholder="Enter your address or area" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-date">Preferred Date</label>
+                                <input type="date" id="service-date" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service-time">Preferred Time</label>
+                                <select id="service-time" required>
+                                    <option value="" disabled selected hidden>Select preferred time</option>
+                                    <option>Morning (8am - 12pm)</option>
+                                    <option>Afternoon (12pm - 4pm)</option>
+                                    <option>Evening (4pm - 7pm)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-budget">Estimated Budget (₦)</label>
+                                <input type="number" id="service-budget"
+                                    placeholder="e.g. 15000" min="0">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service-image">Upload an Image (Optional)</label>
+                            <input type="file" id="service-image" accept="image/*">
+                            <small>You can upload an image to help the professional understand the job.</small>
+                        </div>
+
+                        <div class="booking-actions">
+                            <button type="submit" class="booking-submit-btn">
+                                Submit Service Request
+                            </button>
+                        </div>
+
+                        <p id="booking-message" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+
+    <script src="js/booking.js"></script>
+</body>
+</html>

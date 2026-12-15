@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+    <title>My Requests | Genitor</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <a href="index.html" class="dashboard-logo">Genitor<span>.</span></a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">JD</div>
+            <div>
+                <h3>John Doe</h3>
+                <p>Customer Account</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="customer-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="book-service.html" class="sidebar-link">
+                            <span>＋</span> Book a Service
+                        </a>
+
+                        <a href="my-requests.html" class="sidebar-link active">
+                            <span>▤</span> My Requests
+                        </a>
+
+                        <a href="track-job.html" class="sidebar-link">
+                            <span>◷</span> Track a Job
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="payments.html" class="sidebar-link">
+                            <span>▣</span> Payments
+                        </a>
+
+                        <a href="profile-settings.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+            
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link"><span>↪</span>Back to Website</a>
+            <a href="auth.html" class="sidebar-link logout-link"><span>⇥</span>Logout</a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>My Requests</h2>
+                <p>Manage and monitor all your service bookings.</p>
+            </div>
+
+            <div class="header-actions">
+                <button class="notification-btn" aria-label="Notifications">♧<span></span></button>
+                <div class="header-user">
+                    <div class="profile-avatar small-avatar">JD</div>
+                    <span>John Doe</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <!-- Page Heading -->
+            <div class="requests-heading">
+                <div>
+                    <h2>All Service Requests</h2>
+                    <p>Here is an overview of your service booking history.</p>
+                </div>
+
+                <a href="book-service.html" class="new-request-btn">
+                    + Book New Service
+                </a>
+            </div>
+
+            <!-- Request Statistics -->
+            <div class="stats-grid requests-stats">
+
+                <div class="stat-card">
+                    <div class="stat-icon">▤</div>
+                    <p>Total Requests</p>
+                    <h2>12</h2>
+                    <span>All your bookings</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">◷</div>
+                    <p>Pending</p>
+                    <h2>03</h2>
+                    <span>Awaiting confirmation</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">↻</div>
+                    <p>In Progress</p>
+                    <h2>01</h2>
+                    <span>Currently being handled</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">✓</div>
+                    <p>Completed</p>
+                    <h2>08</h2>
+                    <span>Successfully completed</span>
+                </div>
+
+            </div>
+
+            <!-- Requests Table -->
+            <div class="dashboard-section requests-table-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Recent Bookings</h2>
+                        <p>View the details and status of your requests.</p>
+                    </div>
+                </div>
+
+
+                <div class="request-filters">
+                    <button class="filter-btn active" data-filter="all">All Requests</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="progress">In Progress</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Request ID</th>
+                                <th>Service</th>
+                                <th>Professional</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr data-status="pending">
+                                <td>#GNT-0012</td>
+                                <td>Plumbing</td>
+                                <td>Michael James</td>
+                                <td>10 Dec 2026</td>
+                                <td>₦15,000</td>
+                                <td><span class="status pending">Pending</span></td>
+                                <td><a href="#" class="request-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-status="completed">
+                                <td>#GNT-0011</td>
+                                <td>House Cleaning</td>
+                                <td>Sarah Williams</td>
+                                <td>08 Dec 2026</td>
+                                <td>₦20,000</td>
+                                <td><span class="status completed">Completed</span></td>
+                                <td><a href="#" class="request-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-status="progress">
+                                <td>#GNT-0010</td>
+                                <td>Electrical</td>
+                                <td>David Brown</td>
+                                <td>05 Dec 2026</td>
+                                <td>₦12,000</td>
+                                <td><span class="status progress">In Progress</span></td>
+                                <td><a href="#" class="request-view-btn">View</a></td>
+                            </tr>
+
+                            <tr data-status="pending">
+                                <td>#GNT-0009</td>
+                                <td>Carpentry</td>
+                                <td>Not Assigned</td>
+                                <td>02 Dec 2026</td>
+                                <td>₦25,000</td>
+                                <td><span class="status pending">Pending</span></td>
+                                <td><a href="#" class="request-view-btn">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+</div>
+
+
+<script src="js/requests.js"></script>
+</body>
+</html>

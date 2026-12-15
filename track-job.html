@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+    <title>Track a Job | Genitor</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="dashboard-logo">Genitor<span>.</span></a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">JD</div>
+            <div>
+                <h3>John Doe</h3>
+                <p>Customer Account</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="customer-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="book-service.html" class="sidebar-link">
+                            <span>＋</span> Book a Service
+                        </a>
+
+                        <a href="my-requests.html" class="sidebar-link">
+                            <span>▤</span> My Requests
+                        </a>
+
+                        <a href="track-job.html" class="sidebar-link active">
+                            <span>◷</span> Track a Job
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="payments.html" class="sidebar-link">
+                            <span>▣</span> Payments
+                        </a>
+
+                        <a href="profile-settings.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link"><span>↪</span>Back to Website</a>
+            <a href="auth.html" class="sidebar-link logout-link"><span>⇥</span>Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>Track a Job</h2>
+                <p>Stay updated on the progress of your service request.</p>
+            </div>
+
+            <div class="header-actions">
+                <button class="notification-btn" aria-label="Notifications">♧<span></span></button>
+
+                <div class="header-user">
+                    <div class="profile-avatar small-avatar">JD</div>
+                    <span>John Doe</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <!-- Page Introduction -->
+            <div class="tracking-intro">
+                <div>
+                    <h2>Job Tracking Overview</h2>
+                    <p>Monitor your active service and stay informed at every stage.</p>
+                </div>
+
+                <a href="my-requests.html" class="tracking-back-btn">
+                    View My Requests
+                </a>
+            </div>
+
+            <!-- Job Information -->
+            <div class="tracking-job-card">
+
+                <div class="tracking-job-header">
+                    <div>
+                        <span class="tracking-label">CURRENT SERVICE REQUEST</span>
+                        <h2>Kitchen Plumbing Repair</h2>
+                        <p>Request ID: #GNT-0010</p>
+                    </div>
+
+                    <span class="status progress">In Progress</span>
+                </div>
+
+                <div class="tracking-job-details">
+
+                    <div>
+                        <span>Service Category</span>
+                        <strong>Plumbing</strong>
+                    </div>
+
+                    <div>
+                        <span>Scheduled Date</span>
+                        <strong>15 December 2026</strong>
+                    </div>
+
+                    <div>
+                        <span>Service Location</span>
+                        <strong>Gwarinpa, Abuja</strong>
+                    </div>
+
+                    <div>
+                        <span>Estimated Amount</span>
+                        <strong>₦15,000</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Progress Tracker -->
+            <div class="dashboard-section tracking-progress-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Service Progress</h2>
+                        <p>Follow the progress of your service request.</p>
+                    </div>
+                </div>
+
+                <div class="job-timeline">
+
+                    <div class="timeline-step completed">
+                        <div class="timeline-icon">✓</div>
+                        <div class="timeline-content">
+                            <h3>Request Submitted</h3>
+                            <p>Your service request has been successfully submitted.</p>
+                            <span>15 Dec 2026 · 9:00 AM</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step completed">
+                        <div class="timeline-icon">✓</div>
+                        <div class="timeline-content">
+                            <h3>Professional Assigned</h3>
+                            <p>A professional has been assigned to your request.</p>
+                            <span>15 Dec 2026 · 9:30 AM</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step active">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <h3>Job in Progress</h3>
+                            <p>Your assigned professional is currently handling the job.</p>
+                            <span>Currently in progress</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="timeline-icon">4</div>
+                        <div class="timeline-content">
+                            <h3>Job Completed</h3>
+                            <p>The professional will mark the service as completed.</p>
+                            <span>Awaiting completion</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Assigned Professional -->
+            <div class="dashboard-section professional-card">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Your Assigned Professional</h2>
+                        <p>Details of the person handling your service.</p>
+                    </div>
+                </div>
+
+                <div class="professional-details">
+
+                    <div class="professional-avatar">MJ</div>
+
+                    <div class="professional-info">
+                        <h3>Michael James</h3>
+                        <p>Verified Plumbing Professional</p>
+                        <span>★ 4.8 Rating · 5 Years Experience</span>
+                    </div>
+
+                    <div class="professional-actions">
+                        <a href="tel:+2348000000000" class="contact-professional-btn">
+                            Contact Professional
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Support -->
+            <div class="tracking-support">
+                <div>
+                    <h3>Need assistance with this job?</h3>
+                    <p>Contact our support team if you have questions or concerns.</p>
+                </div>
+
+                <a href="#" class="tracking-support-btn">Contact Support</a>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

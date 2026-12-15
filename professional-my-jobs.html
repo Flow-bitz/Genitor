@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+
+    <title>My Jobs | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">MJ</div>
+
+                <div>
+                    <h3>Michael James</h3>
+                    <p>Professional Account</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="professional-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="professional-jobs.html" class="sidebar-link">
+                            <span>＋</span> Available Jobs
+                        </a>
+
+                        <a href="professional-my-jobs.html" class="sidebar-link active">
+                            <span>▤</span> My Jobs
+                        </a>
+
+                        <a href="professional-schedule.html" class="sidebar-link">
+                            <span>◷</span> My Schedule
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="professional-earnings.html" class="sidebar-link">
+                            <span>▣</span> Earnings
+                        </a>
+
+                        <a href="professional-profile.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="professional-support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>My Jobs</h2>
+                    <p>Manage your assigned and ongoing service jobs.</p>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+
+                
+                <!-- JOB STATISTICS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">▤</div>
+                        <p>Total Jobs</p>
+                        <h2>32</h2>
+                        <span>All assigned jobs</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">◷</div>
+                        <p>Pending Jobs</p>
+                        <h2>03</h2>
+                        <span>Awaiting your attention</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⚒</div>
+                        <p>Active Jobs</p>
+                        <h2>04</h2>
+                        <span>Currently in progress</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✓</div>
+                        <p>Completed Jobs</p>
+                        <h2>25</h2>
+                        <span>Successfully completed</span>
+                    </div>
+
+                </div>
+
+
+                <!-- MY JOBS LIST -->
+
+
+                <div class="request-filters">
+
+                    <button class="filter-btn active" data-filter="all">
+                        All Jobs
+                    </button>
+
+                    <button class="filter-btn" data-filter="pending">
+                        Pending
+                    </button>
+
+                    <button class="filter-btn" data-filter="progress">
+                        In Progress
+                    </button>
+
+                    <button class="filter-btn" data-filter="completed">
+                        Completed
+                    </button>
+
+                </div>
+
+
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>My Jobs</h2>
+                            <p>View and manage all your assigned jobs.</p>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="dashboard-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Job Details</th>
+                                    <th>Customer</th>
+                                    <th>Location</th>
+                                    <th>Budget</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr data-status="progress">
+                                    <td>
+                                        <strong>Kitchen Plumbing Repair</strong>
+                                        <small>#JOB-0012</small>
+                                    </td>
+                                    <td>John Doe</td>
+                                    <td>Gwarinpa, Abuja</td>
+                                    <td>₦15,000</td>
+                                    <td><span class="status-badge progress">In Progress</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="pending">
+                                    <td>
+                                        <strong>Bathroom Cleaning</strong>
+                                        <small>#JOB-0011</small>
+                                    </td>
+                                    <td>Sarah Williams</td>
+                                    <td>Wuse 2, Abuja</td>
+                                    <td>₦12,000</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="completed">
+                                    <td>
+                                        <strong>Pipe Installation</strong>
+                                        <small>#JOB-0010</small>
+                                    </td>
+                                    <td>David Brown</td>
+                                    <td>Jabi, Abuja</td>
+                                    <td>₦20,000</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="pending">
+                                    <td>
+                                        <strong>Electrical Socket Repair</strong>
+                                        <small>#JOB-0009</small>
+                                    </td>
+                                    <td>Michael Smith</td>
+                                    <td>Life Camp, Abuja</td>
+                                    <td>₦18,000</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/professional-my-jobs.js"></script>
+</body>
+</html>

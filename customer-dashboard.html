@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Customer Dashboard | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">JD</div>
+
+                <div>
+                    <h3>John Doe</h3>
+                    <p>Customer Account</p>
+                </div>
+            </div>
+
+            
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="customer-dashboard.html" class="sidebar-link active">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="book-service.html" class="sidebar-link">
+                            <span>＋</span> Book a Service
+                        </a>
+
+                        <a href="my-requests.html" class="sidebar-link">
+                            <span>▤</span> My Requests
+                        </a>
+
+                        <a href="track-job.html" class="sidebar-link">
+                            <span>◷</span> Track a Job
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+                        <a href="payments.html" class="sidebar-link">
+                            <span>▣</span> Payments
+                        </a>
+
+                        <a href="profile-settings.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back, John!</p>
+                </div>
+
+                <div class="header-actions">
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        ♧
+                        <span></span>
+                    </button>
+
+                    <div class="header-user">
+                        <div class="profile-avatar small-avatar">JD</div>
+                        <span>John Doe</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+                <div class="welcome-banner">
+                    <div>
+                        <p>YOUR SERVICE OVERVIEW</p>
+
+                        <h1>How can we help you today?</h1>
+
+                        <span>
+                            Find trusted professionals and get your
+                            household tasks taken care of.
+                        </span>
+
+                        <a href="#" class="banner-btn">
+                            Book a Service
+                        </a>
+                    </div>
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">▤</div>
+                        <p>Total Requests</p>
+                        <h2>12</h2>
+                        <span>All service requests</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">◷</div>
+                        <p>Pending Requests</p>
+                        <h2>03</h2>
+                        <span>Awaiting attention</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✓</div>
+                        <p>Completed Jobs</p>
+                        <h2>08</h2>
+                        <span>Successfully completed</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">₦</div>
+                        <p>Total Spent</p>
+                        <h2>₦85,000</h2>
+                        <span>Your service expenses</span>
+                    </div>
+
+                </div>
+
+
+                <!-- RECENT REQUESTS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Recent Requests</h2>
+                            <p>Keep track of your latest service bookings.</p>
+                        </div>
+
+                        <a href="#">View All</a>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Service</th>
+                                    <th>Professional</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Plumbing</td>
+                                    <td>Michael James</td>
+                                    <td>10 Dec 2026</td>
+                                    <td>₦15,000</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>House Cleaning</td>
+                                    <td>Sarah Williams</td>
+                                    <td>08 Dec 2026</td>
+                                    <td>₦20,000</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Electrical</td>
+                                    <td>David Brown</td>
+                                    <td>05 Dec 2026</td>
+                                    <td>₦12,000</td>
+                                    <td><span class="status progress">In Progress</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTIONS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>Access frequently used features.</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#">
+                            <span>＋</span>
+                            <h3>Book a Service</h3>
+                            <p>Find a professional for your needs.</p>
+                        </a>
+
+                        <a href="#">
+                            <span>▤</span>
+                            <h3>My Requests</h3>
+                            <p>Manage your service bookings.</p>
+                        </a>
+
+                        <a href="#">
+                            <span>♙</span>
+                            <h3>My Profile</h3>
+                            <p>Update your personal information.</p>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
