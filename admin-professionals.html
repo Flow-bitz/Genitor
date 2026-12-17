@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Manage Professionals | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AD</div>
+
+                <div>
+                    <h3>Admin User</h3>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+            
+            
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="admin-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="admin-users.html" class="sidebar-link">
+                            <span>♙</span> Users
+                        </a>
+
+                        <a href="admin-professionals.html" class="sidebar-link active">
+                            <span>✓</span> Professionals
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">MANAGEMENT</p>
+
+                    <div class="nav-links">
+                        <a href="admin-categories.html" class="sidebar-link">
+                            <span>▤</span> Categories
+                        </a>
+
+                        <a href="admin-requests.html" class="sidebar-link">
+                            <span>◷</span> Requests & Bookings
+                        </a>
+
+                        <a href="admin-assignments.html" class="sidebar-link">
+                            <span>⇄</span> Job Assignments
+                        </a>
+
+                        <a href="admin-payments.html" class="sidebar-link">
+                            <span>₦</span> Payments
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">SYSTEM</p>
+
+                    <div class="nav-links">
+                        <a href="admin-support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+
+                        <a href="admin-notifications.html" class="sidebar-link">
+                            <span>♧</span> Notifications
+                        </a>
+
+                        <a href="admin-reports.html" class="sidebar-link">
+                            <span>▥</span> Reports
+                        </a>
+
+                        <a href="admin-settings.html" class="sidebar-link">
+                            <span>⚙</span> Website Settings
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h2>Manage Professionals</h2>
+                    <p>View, monitor and manage all registered service professionals on Genitor.</p>
+                </div>
+
+                <div class="header-actions">
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        ♧
+                        <span></span>
+                    </button>
+
+                    
+                    <div class="header-user">
+                        <div class="profile-avatar small-avatar">AD</div>
+                        <span>Admin User</span>
+                    </div>
+
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+                
+                <div class="welcome-banner">
+                    <div>
+                        <p>PROFESSIONAL MANAGEMENT</p>
+                        <h1>Manage Genitor Professionals</h1>
+                        <span>
+                            Review registered service professionals, monitor their
+                            activities, check verification status and manage their accounts.
+                        </span>
+                        <a href="#professionals-table" class="banner-btn">View Professionals</a>
+                    </div>
+                </div>
+
+
+
+                
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">♙</div>
+                        <p>Total Professionals</p>
+                        <h2>185</h2>
+                        <span>Registered platform users</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✓</div>
+                        <p>Verified Professionals</p>
+                        <h2>120</h2>
+                        <span>Verified and registered workers</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">▤</div>
+                        <p>Pending Verification</p>
+                        <h2>45</h2>
+                        <span>All service requests</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">₦</div>
+                        <p>Suspended Professionals</p>
+                        <h2>20</h2>
+                        <span>Total revenue generated</span>
+                    </div>
+
+                </div>
+
+
+
+                              
+                <!-- REGISTERED PROFESSIONALS -->
+                <div class="dashboard-section" id="professionals-table">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Registered Professionals</h2>
+                            <p>View and manage service professionals registered on Genitor.</p>
+                        </div>
+
+                        <a href="#">View All</a>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Professional ID</th>
+                                    <th>Full Name</th>
+                                    <th>Service Category</th>
+                                    <th>Operating Location</th>
+                                    <th>Date Joined</th>
+                                    <th>Verification Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>#PRO-0012</td>
+                                    <td>Michael James</td>
+                                    <td>Plumbing</td>
+                                    <td>Gwarinpa, Abuja</td>
+                                    <td>15 Dec 2026</td>
+                                    <td><span class="status completed">Verified</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#PRO-0011</td>
+                                    <td>Grace Johnson</td>
+                                    <td>Cleaning</td>
+                                    <td>Wuse 2, Abuja</td>
+                                    <td>12 Dec 2026</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#PRO-0010</td>
+                                    <td>David Williams</td>
+                                    <td>Electrical</td>
+                                    <td>Jabi, Abuja</td>
+                                    <td>10 Dec 2026</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#PRO-0009</td>
+                                    <td>Samuel Brown</td>
+                                    <td>Carpentry</td>
+                                    <td>Life Camp, Abuja</td>
+                                    <td>08 Dec 2026</td>
+                                    <td><span class="status completed">Verified</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                
+                                
+                <!-- PROFESSIONAL MANAGEMENT ACTIONS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Professional Management Actions</h2>
+                            <p>Quickly access important professional management tasks.</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#professionals-table">
+                            <span>✓</span>
+                            <h3>View All Professionals</h3>
+                            <p>Browse and review registered service professionals.</p>
+                        </a>
+
+                        <a href="#professionals-table">
+                            <span>♙</span>
+                            <h3>Review Verifications</h3>
+                            <p>Check professionals awaiting account verification.</p>
+                        </a>
+
+                        <a href="admin-requests.html">
+                            <span>▤</span>
+                            <h3>View Service Requests</h3>
+                            <p>Monitor jobs and requests assigned to professionals.</p>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

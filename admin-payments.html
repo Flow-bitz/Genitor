@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Payments & Commissions | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AD</div>
+
+                <div>
+                    <h3>Admin User</h3>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+            
+            
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="admin-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="admin-users.html" class="sidebar-link">
+                            <span>♙</span> Users
+                        </a>
+
+                        <a href="admin-professionals.html" class="sidebar-link">
+                            <span>✓</span> Professionals
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">MANAGEMENT</p>
+
+                    <div class="nav-links">
+                        <a href="admin-categories.html" class="sidebar-link">
+                            <span>▤</span> Categories
+                        </a>
+
+                        <a href="admin-requests.html" class="sidebar-link">
+                            <span>◷</span> Requests & Bookings
+                        </a>
+
+                        <a href="admin-assignments.html" class="sidebar-link">
+                            <span>⇄</span> Job Assignments
+                        </a>
+
+                        <a href="admin-payments.html" class="sidebar-link active">
+                            <span>₦</span> Payments
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">SYSTEM</p>
+
+                    <div class="nav-links">
+                        <a href="admin-support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+
+                        <a href="admin-notifications.html" class="sidebar-link">
+                            <span>♧</span> Notifications
+                        </a>
+
+                        <a href="admin-reports.html" class="sidebar-link">
+                            <span>▥</span> Reports
+                        </a>
+
+                        <a href="admin-settings.html" class="sidebar-link">
+                            <span>⚙</span> Website Settings
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h2>Payments & Commissions</h2>
+                    <p>Monitor customer payments, professional earnings and platform commissions.</p>
+                </div>
+
+                <div class="header-actions">
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        ♧
+                        <span></span>
+                    </button>
+
+                    
+                    <div class="header-user">
+                        <div class="profile-avatar small-avatar">AD</div>
+                        <span>Admin User</span>
+                    </div>
+
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+                
+                <div class="welcome-banner">
+                    <div>
+                        <p>PAYMENT & FINANCIAL MANAGEMENT</p>
+                        <h1>Manage Payments & Commissions</h1>
+                        <span>
+                            Monitor customer transactions, track professional payments,
+                            review platform commissions and maintain financial records across Genitor.
+                        </span>
+                        <a href="#payments-table" class="banner-btn">View Transactions</a>
+                    </div>
+                </div>
+
+
+                
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div>
+                            <h3>₦8.5M</h3>
+                            <p>Total Revenue</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⏳</div>
+                        <div>
+                            <h3>₦450K</h3>
+                            <p>Pending Payments</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div>
+                            <h3>₦7.2M</h3>
+                            <p>Completed Payments</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📊</div>
+                        <div>
+                            <h3>₦850K</h3>
+                            <p>Platform Commissions</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- COMMISSION OVERVIEW -->
+                <div class="dashboard-section" id="commission-overview">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Commission Overview</h2>
+                            <p>Monitor how Genitor earns from completed service transactions.</p>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card">
+                            <div class="stat-icon">📈</div>
+                            <div>
+                                <h3>10%</h3>
+                                <p>Platform Commission Rate</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div>
+                                <h3>₦850,000</h3>
+                                <p>Total Commission Earned</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">⏳</div>
+                            <div>
+                                <h3>₦75,000</h3>
+                                <p>Pending Commission</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                              
+                
+                
+                <!-- SERVICE REQUESTS & BOOKINGS -->
+                <div class="dashboard-section" id="requests-table">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Payment Transactions</h2>
+                            <p>View and monitor all customer payments and transaction records across Genitor.</p>
+                        </div>
+
+                        <a href="#requests-table">View All</a>
+                    </div>
+
+
+                    <div class="request-filters">
+                        <button class="filter-btn active" data-filter="all">All Transactions</button>
+                        <button class="filter-btn" data-filter="successful">Successful</button>
+                        <button class="filter-btn" data-filter="pending">Pending</button>
+                        <button class="filter-btn" data-filter="failed">Failed</button>
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table id="payments-table">
+                            <thead>
+                                <tr>
+                                    <th>Transaction ID</th>
+                                    <th>Customer</th>
+                                    <th>Service</th>
+                                    <th>Professional</th>
+                                    <th>Amount</th>
+                                    <th>Commission</th>
+                                    <th>Payment Method</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr data-status="successful">
+                                    <td>#PAY-0012</td>
+                                    <td>John Doe</td>
+                                    <td>Plumbing</td>
+                                    <td>Michael James</td>
+                                    <td>₦15,000</td>
+                                    <td>₦1,500</td>
+                                    <td>Bank Transfer</td>
+                                    <td>15 Dec 2026</td>
+                                    <td><span class="status completed">Successful</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="successful">
+                                    <td>#PAY-0011</td>
+                                    <td>Sarah Williams</td>
+                                    <td>House Cleaning</td>
+                                    <td>Grace Johnson</td>
+                                    <td>₦20,000</td>
+                                    <td>₦2,000</td>
+                                    <td>Debit Card</td>
+                                    <td>14 Dec 2026</td>
+                                    <td><span class="status completed">Successful</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="pending">
+                                    <td>#PAY-0010</td>
+                                    <td>David Brown</td>
+                                    <td>Electrical</td>
+                                    <td>David Williams</td>
+                                    <td>₦12,000</td>
+                                    <td>₦1,200</td>
+                                    <td>Bank Transfer</td>
+                                    <td>13 Dec 2026</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="failed">
+                                    <td>#PAY-0009</td>
+                                    <td>Mary Johnson</td>
+                                    <td>Carpentry</td>
+                                    <td>Samuel Brown</td>
+                                    <td>₦25,000</td>
+                                    <td>₦2,500</td>
+                                    <td>Debit Card</td>
+                                    <td>12 Dec 2026</td>
+                                    <td><span class="status failed">Failed</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+                
+                                
+                
+                
+                <!-- REQUEST MANAGEMENT ACTIONS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Payment Management Actions</h2>
+                            <p>Quickly access important service request management tasks.</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#payments-table">
+                            <span>▤</span>
+                            <h3>View All Transactions</h3>
+                            <p>Review all customer transactions and their payment statuses.</p>
+                        </a>
+
+                        <a href="#payments-table">
+                            <span>◷</span>
+                            <h3>Review Pending Payments</h3>
+                            <p>Monitor transactions awaiting payment confirmation.</p>
+                        </a>
+
+                        <a href="#commission-overview">
+                            <span>⇄</span>
+                            <h3>View Commission Records</h3>
+                            <p>Review platform commissions earned from service transactions.</p>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/admin-payments.js"></script>
+</body>
+</html>

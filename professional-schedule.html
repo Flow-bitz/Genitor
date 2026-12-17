@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+
+    <title>My Schedule | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">MJ</div>
+
+                <div>
+                    <h3>Michael James</h3>
+                    <p>Professional Account</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+
+                        <a href="professional-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="professional-jobs.html" class="sidebar-link">
+                            <span>＋</span> Available Jobs
+                        </a>
+
+                        <a href="professional-my-jobs.html" class="sidebar-link">
+                            <span>▤</span> My Jobs
+                        </a>
+
+                        <a href="professional-schedule.html" class="sidebar-link active">
+                            <span>◷</span> My Schedule
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">ACCOUNT</p>
+
+                    <div class="nav-links">
+
+                        <a href="professional-earnings.html" class="sidebar-link">
+                            <span>▣</span> Earnings
+                        </a>
+
+                        <a href="professional-profile.html" class="sidebar-link">
+                            <span>♙</span> My Profile
+                        </a>
+
+                        <a href="professional-support.html" class="sidebar-link">
+                            <span>?</span> Support
+                        </a>
+
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>My Schedule</h2>
+                    <p>Keep track of your upcoming service appointments.</p>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+
+                
+                <!-- SCHEDULE STATISTICS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">◷</div>
+                        <p>Total Appointments</p>
+                        <h2>12</h2>
+                        <span>All scheduled appointments</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">▣</div>
+                        <p>Upcoming Jobs</p>
+                        <h2>05</h2>
+                        <span>Jobs scheduled ahead</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⚒</div>
+                        <p>Ongoing Jobs</p>
+                        <h2>04</h2>
+                        <span>Currently in progress</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✓</div>
+                        <p>Completed Jobs</p>
+                        <h2>03</h2>
+                        <span>Successfully completed</span>
+                    </div>
+
+                </div>
+
+
+                <!-- SCHEDULE APPOINTMENTS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Upcoming Appointments</h2>
+                            <p>View and manage your scheduled service appointments.</p>
+                        </div>
+                    </div>
+
+                    <div class="request-filters">
+                        <button class="filter-btn active" data-filter="all">
+                            All Appointments
+                        </button>
+
+                        <button class="filter-btn" data-filter="pending">
+                            Upcoming
+                        </button>
+
+                        <button class="filter-btn" data-filter="progress">
+                            In Progress
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Job Details</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Location</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr data-status="pending">
+                                    <td>
+                                        <strong>Kitchen Plumbing Repair</strong><br>
+                                        <small>#JOB-0012</small>
+                                    </td>
+                                    <td>John Doe</td>
+                                    <td>17 Dec 2026</td>
+                                    <td>10:00 AM</td>
+                                    <td>Gwarinpa</td>
+                                    <td><span class="status-badge pending">Upcoming</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="pending">
+                                    <td>
+                                        <strong>Bathroom Cleaning</strong><br>
+                                        <small>#JOB-0011</small>
+                                    </td>
+                                    <td>Sarah Williams</td>
+                                    <td>18 Dec 2026</td>
+                                    <td>12:00 PM</td>
+                                    <td>Wuse 2</td>
+                                    <td><span class="status-badge pending">Upcoming</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="progress">
+                                    <td>
+                                        <strong>Pipe Installation</strong><br>
+                                        <small>#JOB-0010</small>
+                                    </td>
+                                    <td>David Brown</td>
+                                    <td>19 Dec 2026</td>
+                                    <td>09:00 AM</td>
+                                    <td>Jabi</td>
+                                    <td><span class="status-badge progress">In Progress</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="pending">
+                                    <td>
+                                        <strong>Electrical Socket Repair</strong><br>
+                                        <small>#JOB-0009</small>
+                                    </td>
+                                    <td>Michael Smith</td>
+                                    <td>20 Dec 2026</td>
+                                    <td>02:00 PM</td>
+                                    <td>Life Camp</td>
+                                    <td><span class="status-badge pending">Upcoming</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/professional-schedule.js"></script>
+</body>
+</html>

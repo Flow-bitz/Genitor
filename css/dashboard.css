@@ -2027,3 +2027,318 @@ td {
     min-width: 0;
 }
 
+
+
+
+/* PROFESSIONAL PROFILE & VERIFICATION */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #071B3B;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #DCE2EA;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #071B3B;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #071B3B;
+    box-shadow: 0 0 0 3px rgba(7, 27, 59, 0.08);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+
+
+
+/* PROFILE FORM SECTIONS */
+
+#professional-profile-form,
+#professional-service-form {
+    background: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+#professional-profile-form .form-group,
+#professional-service-form .form-group {
+    max-width: 100%;
+}
+
+#professional-profile-form .primary-btn,
+#professional-service-form .primary-btn {
+    margin-top: 5px;
+}
+
+
+
+
+/* VERIFICATION DOCUMENTS */
+
+#identity-upload,
+#certificate-upload,
+#profile-photo {
+    padding: 10px;
+    background: #F5F7FA;
+    border: 1px dashed #C8D2E1;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#submit-verification {
+    margin-top: 10px;
+}
+
+#verification-message,
+#profile-message,
+#service-message {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+
+
+/* PROFILE VERIFICATION STATUS */
+
+.profile-verification-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 20px;
+    background: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.profile-verification-status p {
+    font-size: 13px;
+    color: #687386;
+    margin-top: 5px;
+}
+
+.profile-verification-status h4 {
+    font-size: 14px;
+    color: #071B3B;
+}
+
+
+
+/* PROFILE PAGE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+    #professional-profile-form,
+    #professional-service-form {
+        padding: 16px;
+    }
+
+    .profile-verification-status {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+
+
+/* PROFILE PAGE BUTTONS */
+
+#professional-profile-form .primary-btn,
+#professional-service-form .primary-btn,
+#submit-verification {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    background: #071B3B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#professional-profile-form .primary-btn:hover,
+#professional-service-form .primary-btn:hover,
+#submit-verification:hover {
+    background: #FFD21F;
+    color: #071B3B;
+}
+
+#professional-profile-form .primary-btn:active,
+#professional-service-form .primary-btn:active,
+#submit-verification:active {
+    transform: scale(0.98);
+}
+
+
+
+
+/* FIXED-LOOK DESKTOP SIDEBAR */
+
+@media screen and (min-width: 769px) {
+    .sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        overflow: hidden;
+    }
+
+    .sidebar-nav {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+    }
+
+    .sidebar-bottom {
+        margin-top: auto;
+        flex-shrink: 0;
+    }
+}
+
+
+
+
+/* ADMIN ADD CATEGORY FORM */
+
+#add-category-form {
+    background: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+#add-category-form .primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    background: #071B3B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#add-category-form .primary-btn:hover {
+    background: #FFD21F;
+    color: #071B3B;
+}
+
+#category-message {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+@media screen and (max-width: 768px) {
+    #add-category-form {
+        padding: 16px;
+    }
+}
+
+
+/* ADMIN JOB ASSIGNMENT FORM */
+
+#assignment-form {
+    background: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+#assignment-form .form-group {
+    margin-bottom: 18px;
+}
+
+#assignment-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #071B3B;
+}
+
+#assignment-form input,
+#assignment-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DCE2EA;
+    border-radius: 7px;
+    font-size: 13px;
+    outline: none;
+}
+
+#assignment-form input:focus,
+#assignment-form select:focus {
+    border-color: #071B3B;
+}
+
+#assignment-form .primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    background: #071B3B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#assignment-form .primary-btn:hover {
+    background: #FFD21F;
+    color: #071B3B;
+}
+
+#assignment-message {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 768px) {
+    #assignment-form {
+        padding: 16px;
+    }
+}
