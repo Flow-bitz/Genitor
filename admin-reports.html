@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Reports & Analytics | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="dashboard-logo">
+            Genitor<span>.</span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+            <div>
+                <h3>Admin User</h3>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav professional-nav">
+
+            <div class="nav-group">
+                <p class="nav-heading">MAIN MENU</p>
+
+                <div class="nav-links">
+                    <a href="admin-dashboard.html" class="sidebar-link">
+                        <span>▦</span> Dashboard
+                    </a>
+
+                    <a href="admin-users.html" class="sidebar-link">
+                        <span>♙</span> Users
+                    </a>
+
+                    <a href="admin-professionals.html" class="sidebar-link">
+                        <span>✓</span> Professionals
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-group">
+                <p class="nav-heading">MANAGEMENT</p>
+
+                <div class="nav-links">
+                    <a href="admin-categories.html" class="sidebar-link">
+                        <span>▤</span> Categories
+                    </a>
+
+                    <a href="admin-requests.html" class="sidebar-link">
+                        <span>◷</span> Requests & Bookings
+                    </a>
+
+                    <a href="admin-assignments.html" class="sidebar-link">
+                        <span>⇄</span> Job Assignments
+                    </a>
+
+                    <a href="admin-payments.html" class="sidebar-link">
+                        <span>₦</span> Payments
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-group">
+                <p class="nav-heading">SYSTEM</p>
+
+                <div class="nav-links">
+                    <a href="admin-support.html" class="sidebar-link">
+                        <span>?</span> Support
+                    </a>
+
+                    <a href="admin-notifications.html" class="sidebar-link">
+                        <span>♧</span> Notifications
+                    </a>
+
+                    <a href="admin-reports.html" class="sidebar-link active">
+                        <span>▥</span> Reports
+                    </a>
+
+                    <a href="admin-settings.html" class="sidebar-link">
+                        <span>⚙</span> Website Settings
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link">
+                <span>↪</span>
+                Back to Website
+            </a>
+
+            <a href="auth.html" class="sidebar-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h2>Reports & Analytics</h2>
+                <p>Monitor Genitor's performance and business activities.</p>
+            </div>
+
+            <div class="header-actions">
+                <button class="notification-btn" aria-label="Notifications">
+                    ♧
+                    <span></span>
+                </button>
+
+                <div class="header-user">
+                    <div class="profile-avatar small-avatar">AD</div>
+                    <span>Admin User</span>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- WELCOME BANNER -->
+            <div class="welcome-banner">
+                <div>
+                    <p>GENITOR BUSINESS INTELLIGENCE</p>
+
+                    <h1>Reports & Analytics</h1>
+
+                    <span>
+                        Understand platform performance, track revenue,
+                        monitor service requests and make better business decisions.
+                    </span>
+
+                    <a href="#performance-reports" class="banner-btn">
+                        View Reports
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- REPORT FILTERS -->
+            <div class="dashboard-section report-filter-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Report Period</h2>
+                        <p>Select a period to review platform performance.</p>
+                    </div>
+                </div>
+
+                <div class="report-filters">
+
+                    <div class="form-group">
+                        <label for="report-period">Report Period</label>
+
+                        <select id="report-period">
+                            <option value="all">All Time</option>
+                            <option value="7">Last 7 Days</option>
+                            <option value="30" selected>Last 30 Days</option>
+                            <option value="90">Last 90 Days</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="report-category">Service Category</label>
+
+                        <select id="report-category">
+                            <option value="all" disabled selected hidden>All Categories</option>
+                            <option value="Plumbing">Plumbing</option>
+                            <option value="Electrical">Electrical</option>
+                            <option value="Cleaning">Cleaning</option>
+                            <option value="Carpentry">Carpentry</option>
+                            <option value="Laundry">Laundry</option>
+                            <option value="Painting">Painting</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="primary-btn" id="generate-report">
+                        Generate Report
+                    </button>
+
+                </div>
+
+                <p id="report-filter-feedback" class="report-feedback">
+                    Showing sample data for the selected period.
+                </p>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">₦</div>
+                    <div>
+                        <h3 id="report-revenue">₦2.45M</h3>
+                        <p>Total Revenue</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">▤</div>
+                    <div>
+                        <h3 id="report-bookings">860</h3>
+                        <p>Total Bookings</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">♙</div>
+                    <div>
+                        <h3 id="report-customers">1,065</h3>
+                        <p>Total Customers</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">✓</div>
+                    <div>
+                        <h3 id="report-completed">650</h3>
+                        <p>Completed Jobs</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- PERFORMANCE OVERVIEW -->
+            <div class="dashboard-section" id="performance-reports">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Platform Performance Overview</h2>
+                        <p>Review key business performance indicators.</p>
+                    </div>
+                </div>
+
+                <div class="report-overview-grid">
+
+                    <div class="report-overview-card">
+                        <p>Pending Bookings</p>
+                        <h2 id="report-pending">125</h2>
+                        <span>Awaiting action</span>
+                    </div>
+
+                    <div class="report-overview-card">
+                        <p>In Progress</p>
+                        <h2 id="report-progress">85</h2>
+                        <span>Currently being handled</span>
+                    </div>
+
+                    <div class="report-overview-card">
+                        <p>Cancelled Bookings</p>
+                        <h2 id="report-cancelled">25</h2>
+                        <span>Cancelled requests</span>
+                    </div>
+
+                    <div class="report-overview-card">
+                        <p>Active Professionals</p>
+                        <h2 id="report-professionals">185</h2>
+                        <span>Registered professionals</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE CATEGORY PERFORMANCE -->
+            <div class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Service Category Performance</h2>
+                        <p>Compare the number of bookings across service categories.</p>
+                    </div>
+                </div>
+
+                <div class="category-performance" id="category-performance">
+
+                    <div class="category-performance-item" data-category="Plumbing">
+                        <div class="category-performance-heading">
+                            <strong>Plumbing</strong>
+                            <span>240 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="category-performance-item" data-category="Electrical">
+                        <div class="category-performance-heading">
+                            <strong>Electrical</strong>
+                            <span>180 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="category-performance-item" data-category="Cleaning">
+                        <div class="category-performance-heading">
+                            <strong>Cleaning</strong>
+                            <span>160 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="category-performance-item" data-category="Carpentry">
+                        <div class="category-performance-heading">
+                            <strong>Carpentry</strong>
+                            <span>120 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 50%"></div>
+                        </div>
+                    </div>
+
+                    <div class="category-performance-item" data-category="Laundry">
+                        <div class="category-performance-heading">
+                            <strong>Laundry</strong>
+                            <span>90 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 38%"></div>
+                        </div>
+                    </div>
+
+                    <div class="category-performance-item" data-category="Painting">
+                        <div class="category-performance-heading">
+                            <strong>Painting</strong>
+                            <span>70 bookings</span>
+                        </div>
+                        <div class="report-progress-track">
+                            <div class="report-progress-fill" style="width: 30%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p id="category-empty-state" class="notification-empty" hidden>
+                    No category data available.
+                </p>
+
+            </div>
+
+
+            <!-- RECENT REPORT DATA -->
+            <div class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Recent Booking Report</h2>
+                        <p>Review individual service booking records.</p>
+                    </div>
+
+                    <button type="button" class="primary-btn" id="export-report">
+                        Export CSV
+                    </button>
+                </div>
+
+                <div class="request-filters report-status-filters">
+
+                    <button type="button" class="filter-btn active" data-status="all">
+                        All
+                    </button>
+
+                    <button type="button" class="filter-btn" data-status="Completed">
+                        Completed
+                    </button>
+
+                    <button type="button" class="filter-btn" data-status="In Progress">
+                        In Progress
+                    </button>
+
+                    <button type="button" class="filter-btn" data-status="Pending">
+                        Pending
+                    </button>
+
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table id="report-table">
+
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Customer</th>
+                                <th>Service</th>
+                                <th>Professional</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="report-table-body">
+
+                            <tr data-category="Plumbing" data-status="Completed">
+                                <td>#GN-1001</td>
+                                <td>John Smith</td>
+                                <td>Plumbing</td>
+                                <td>Michael James</td>
+                                <td>₦35,000</td>
+                                <td>16 Dec 2026</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr data-category="Electrical" data-status="In Progress">
+                                <td>#GN-1002</td>
+                                <td>Sarah Johnson</td>
+                                <td>Electrical</td>
+                                <td>David Peter</td>
+                                <td>₦50,000</td>
+                                <td>15 Dec 2026</td>
+                                <td><span class="status progress">In Progress</span></td>
+                            </tr>
+
+                            <tr data-category="Cleaning" data-status="Pending">
+                                <td>#GN-1003</td>
+                                <td>Mary Williams</td>
+                                <td>Cleaning</td>
+                                <td>Not Assigned</td>
+                                <td>₦20,000</td>
+                                <td>14 Dec 2026</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                            <tr data-category="Carpentry" data-status="Completed">
+                                <td>#GN-1004</td>
+                                <td>Daniel Brown</td>
+                                <td>Carpentry</td>
+                                <td>Samuel Okoro</td>
+                                <td>₦65,000</td>
+                                <td>12 Dec 2026</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr data-category="Laundry" data-status="In Progress">
+                                <td>#GN-1005</td>
+                                <td>Grace Adams</td>
+                                <td>Laundry</td>
+                                <td>Peter James</td>
+                                <td>₦15,000</td>
+                                <td>10 Dec 2026</td>
+                                <td><span class="status progress">In Progress</span></td>
+                            </tr>
+
+                            <tr data-category="Painting" data-status="Pending">
+                                <td>#GN-1006</td>
+                                <td>Samuel David</td>
+                                <td>Painting</td>
+                                <td>Not Assigned</td>
+                                <td>₦80,000</td>
+                                <td>08 Dec 2026</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="report-table-empty" class="notification-empty" hidden>
+                    No booking records match your filters.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+            <div class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Report Management Actions</h2>
+                        <p>Quickly access important reporting tools.</p>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+
+                    <a href="#performance-reports">
+                        <span>▥</span>
+                        <h3>Performance Overview</h3>
+                        <p>Review important platform performance indicators.</p>
+                    </a>
+
+                    <a href="#category-performance">
+                        <span>▤</span>
+                        <h3>Category Performance</h3>
+                        <p>Compare service category booking activities.</p>
+                    </a>
+
+                    <a href="#report-table">
+                        <span>⇩</span>
+                        <h3>Export Reports</h3>
+                        <p>Download booking records as a CSV file.</p>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/admin-reports.js"></script>
+
+</body>
+</html>

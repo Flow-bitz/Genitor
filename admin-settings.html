@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Website Settings | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="dashboard-logo">
+            Genitor<span>.</span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+            <div>
+                <h3>Admin User</h3>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav professional-nav">
+
+            <div class="nav-group">
+                <p class="nav-heading">MAIN MENU</p>
+
+                <div class="nav-links">
+                    <a href="admin-dashboard.html" class="sidebar-link">
+                        <span>▦</span> Dashboard
+                    </a>
+
+                    <a href="admin-users.html" class="sidebar-link">
+                        <span>♙</span> Users
+                    </a>
+
+                    <a href="admin-professionals.html" class="sidebar-link">
+                        <span>✓</span> Professionals
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-group">
+                <p class="nav-heading">MANAGEMENT</p>
+
+                <div class="nav-links">
+                    <a href="admin-categories.html" class="sidebar-link">
+                        <span>▤</span> Categories
+                    </a>
+
+                    <a href="admin-requests.html" class="sidebar-link">
+                        <span>◷</span> Requests & Bookings
+                    </a>
+
+                    <a href="admin-assignments.html" class="sidebar-link">
+                        <span>⇄</span> Job Assignments
+                    </a>
+
+                    <a href="admin-payments.html" class="sidebar-link">
+                        <span>₦</span> Payments
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-group">
+                <p class="nav-heading">SYSTEM</p>
+
+                <div class="nav-links">
+                    <a href="admin-support.html" class="sidebar-link">
+                        <span>?</span> Support
+                    </a>
+
+                    <a href="admin-notifications.html" class="sidebar-link">
+                        <span>♧</span> Notifications
+                    </a>
+
+                    <a href="admin-reports.html" class="sidebar-link">
+                        <span>▥</span> Reports
+                    </a>
+
+                    <a href="admin-settings.html" class="sidebar-link active">
+                        <span>⚙</span> Website Settings
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link">
+                <span>↪</span>
+                Back to Website
+            </a>
+
+            <a href="auth.html" class="sidebar-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h2>Website Settings</h2>
+                <p>Manage your platform configuration and preferences.</p>
+            </div>
+
+            <div class="header-actions">
+
+                <button class="notification-btn" aria-label="Notifications">
+                    ♧
+                    <span></span>
+                </button>
+
+                <div class="header-user">
+                    <div class="profile-avatar small-avatar">AD</div>
+                    <span>Admin User</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- WELCOME BANNER -->
+            <div class="welcome-banner">
+
+                <div>
+                    <p>GENITOR PLATFORM MANAGEMENT</p>
+
+                    <h1>Website Settings</h1>
+
+                    <span>
+                        Manage your website information, booking rules,
+                        commissions and platform preferences.
+                    </span>
+
+                    <a href="#general-settings" class="banner-btn">
+                        Manage Settings
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- GENERAL INFORMATION -->
+            <div class="dashboard-section settings-section" id="general-settings">
+
+                <div class="section-header">
+                    <div>
+                        <h2>General Information</h2>
+                        <p>Manage your website's basic information.</p>
+                    </div>
+                </div>
+
+                <form class="settings-form" id="general-settings-form">
+
+                    <div class="settings-grid">
+
+                        <div class="form-group">
+                            <label for="site-name">Website Name</label>
+                            <input type="text" id="site-name" value="Genitor" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="site-email">Support Email</label>
+                            <input type="email" id="site-email" value="support@genitor.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="site-phone">Support Phone Number</label>
+                            <input type="tel" id="site-phone" placeholder="+234 800 000 0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="site-currency">Default Currency</label>
+                            <select id="site-currency">
+                                <option value="NGN" selected>NGN - Nigerian Naira</option>
+                                <option value="USD">USD - US Dollar</option>
+                                <option value="GBP">GBP - British Pound</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="site-address">Business Address</label>
+                            <textarea id="site-address" rows="3" placeholder="Enter your business address"></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="settings-form-footer">
+                        <button type="submit" class="primary-btn">Save General Settings</button>
+                        <p class="settings-feedback" id="general-feedback"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- BOOKING SETTINGS -->
+            <div class="dashboard-section settings-section" id="booking-settings">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Booking Settings</h2>
+                        <p>Configure how customers book services.</p>
+                    </div>
+                </div>
+
+                <form class="settings-form" id="booking-settings-form">
+
+                    <div class="settings-grid">
+
+                        <div class="form-group">
+                            <label for="minimum-booking">Minimum Booking Amount (₦)</label>
+                            <input type="number" id="minimum-booking" min="0" value="2000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-cancellation">Cancellation Period (Hours)</label>
+                            <input type="number" id="booking-cancellation" min="0" value="12">
+                        </div>
+
+                    </div>
+
+                    <div class="settings-options">
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>Allow Customer Cancellations</strong>
+                                <p>Allow customers to cancel their service requests.</p>
+                            </div>
+                            <input type="checkbox" id="allow-cancellation" checked>
+                        </label>
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>Require Professional Verification</strong>
+                                <p>Require admin verification before professionals can receive jobs.</p>
+                            </div>
+                            <input type="checkbox" id="require-verification" checked>
+                        </label>
+
+                    </div>
+
+                    <div class="settings-form-footer">
+                        <button type="submit" class="primary-btn">Save Booking Settings</button>
+                        <p class="settings-feedback" id="booking-feedback"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- COMMISSION SETTINGS -->
+            <div class="dashboard-section settings-section" id="commission-settings">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Commission Settings</h2>
+                        <p>Configure the platform's commission on completed jobs.</p>
+                    </div>
+                </div>
+
+                <form class="settings-form" id="commission-settings-form">
+
+                    <div class="settings-grid">
+
+                        <div class="form-group">
+                            <label for="commission-rate">Platform Commission (%)</label>
+                            <input type="number" id="commission-rate" min="0" max="100" value="10" required>
+                            <small>Enter a percentage between 0 and 100.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="minimum-payout">Minimum Professional Payout (₦)</label>
+                            <input type="number" id="minimum-payout" min="0" value="5000">
+                        </div>
+
+                    </div>
+
+                    <div class="settings-form-footer">
+                        <button type="submit" class="primary-btn">Save Commission Settings</button>
+                        <p class="settings-feedback" id="commission-feedback"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- NOTIFICATION SETTINGS -->
+            <div class="dashboard-section settings-section" id="notification-settings">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Notification Preferences</h2>
+                        <p>Choose which platform notifications should be enabled.</p>
+                    </div>
+                </div>
+
+                <form class="settings-form" id="notification-settings-form">
+
+                    <div class="settings-options">
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>New Booking Notifications</strong>
+                                <p>Receive notifications when a customer creates a booking.</p>
+                            </div>
+                            <input type="checkbox" id="notify-bookings" checked>
+                        </label>
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>Payment Notifications</strong>
+                                <p>Receive notifications when payments are recorded.</p>
+                            </div>
+                            <input type="checkbox" id="notify-payments" checked>
+                        </label>
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>New Professional Registrations</strong>
+                                <p>Receive notifications when a professional registers.</p>
+                            </div>
+                            <input type="checkbox" id="notify-professionals" checked>
+                        </label>
+
+                        <label class="settings-option">
+                            <div>
+                                <strong>Support Ticket Notifications</strong>
+                                <p>Receive notifications when a new support ticket is submitted.</p>
+                            </div>
+                            <input type="checkbox" id="notify-support" checked>
+                        </label>
+
+                    </div>
+
+                    <div class="settings-form-footer">
+                        <button type="submit" class="primary-btn">Save Notification Settings</button>
+                        <p class="settings-feedback" id="notification-feedback"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- MAINTENANCE MODE -->
+            <div class="dashboard-section settings-section maintenance-section" id="maintenance-settings">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Maintenance Mode</h2>
+                        <p>Temporarily restrict public access to the platform.</p>
+                    </div>
+                </div>
+
+                <form class="settings-form" id="maintenance-settings-form">
+
+                    <label class="settings-option maintenance-option">
+                        <div>
+                            <strong>Enable Maintenance Mode</strong>
+                            <p>When enabled, visitors will see a maintenance notice instead of the normal website.</p>
+                        </div>
+
+                        <input type="checkbox" id="maintenance-mode">
+                    </label>
+
+                    <div class="settings-form-footer">
+                        <button type="submit" class="primary-btn">Save Maintenance Settings</button>
+                        <p class="settings-feedback" id="maintenance-feedback"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <p class="settings-disclaimer">
+                These settings are currently demonstration controls. Changes are not permanently saved until backend functionality is connected.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/admin-settings.js"></script>
+
+</body>
+</html>

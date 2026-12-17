@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#071B3B">
+
+    <title>Support Management | Genitor</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="dashboard-logo">
+                Genitor<span>.</span>
+            </a>
+
+            
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AD</div>
+
+                <div>
+                    <h3>Admin User</h3>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+            
+            
+            <nav class="sidebar-nav professional-nav">
+
+                <div class="nav-group">
+                    <p class="nav-heading">MAIN MENU</p>
+
+                    <div class="nav-links">
+                        <a href="admin-dashboard.html" class="sidebar-link">
+                            <span>▦</span> Dashboard
+                        </a>
+
+                        <a href="admin-users.html" class="sidebar-link">
+                            <span>♙</span> Users
+                        </a>
+
+                        <a href="admin-professionals.html" class="sidebar-link">
+                            <span>✓</span> Professionals
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">MANAGEMENT</p>
+
+                    <div class="nav-links">
+                        <a href="admin-categories.html" class="sidebar-link">
+                            <span>▤</span> Categories
+                        </a>
+
+                        <a href="admin-requests.html" class="sidebar-link">
+                            <span>◷</span> Requests & Bookings
+                        </a>
+
+                        <a href="admin-assignments.html" class="sidebar-link">
+                            <span>⇄</span> Job Assignments
+                        </a>
+
+                        <a href="admin-payments.html" class="sidebar-link">
+                            <span>₦</span> Payments
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-group">
+                    <p class="nav-heading">SYSTEM</p>
+
+                    <div class="nav-links">
+                        <a href="admin-support.html" class="sidebar-link active">
+                            <span>?</span> Support
+                        </a>
+
+                        <a href="admin-notifications.html" class="sidebar-link">
+                            <span>♧</span> Notifications
+                        </a>
+
+                        <a href="admin-reports.html" class="sidebar-link">
+                            <span>▥</span> Reports
+                        </a>
+
+                        <a href="admin-settings.html" class="sidebar-link">
+                            <span>⚙</span> Website Settings
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↪</span>
+                    Back to Website
+                </a>
+
+                <a href="auth.html" class="sidebar-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h2>Support Management</h2>
+                    <p>Manage customer and professional enquiries, complaints and support requests.</p>
+                </div>
+
+                <div class="header-actions">
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        ♧
+                        <span></span>
+                    </button>
+
+                    
+                    <div class="header-user">
+                        <div class="profile-avatar small-avatar">AD</div>
+                        <span>Admin User</span>
+                    </div>
+
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+                
+                <div class="welcome-banner">
+                    <div>
+                        <p>GENITOR CUSTOMER SUPPORT</p>
+                        <h1>Manage Support Requests</h1>
+                        <span>
+                            Stay on top of customer enquiries, professional complaints
+                            and technical issues. Provide timely assistance and maintain
+                            a smooth experience across Genitor.
+                        </span>
+                        <a href="#support-table" class="banner-btn">View Support Requests</a>
+                    </div>
+                </div>
+
+
+                
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🎫</div>
+                        <div>
+                            <h3>245</h3>
+                            <p>Total Support Requests</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⏳</div>
+                        <div>
+                            <h3>35</h3>
+                            <p>Open Requests</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🔄</div>
+                        <div>
+                            <h3>20</h3>
+                            <p>In Progress</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div>
+                            <h3>190</h3>
+                            <p>Resolved Requests</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- COMMISSION OVERVIEW -->
+                <div class="dashboard-section" id="commission-overview">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Commission Overview</h2>
+                            <p>Monitor how Genitor earns from completed service transactions.</p>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card">
+                            <div class="stat-icon">📈</div>
+                            <div>
+                                <h3>10%</h3>
+                                <p>Platform Commission Rate</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div>
+                                <h3>₦850,000</h3>
+                                <p>Total Commission Earned</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">⏳</div>
+                            <div>
+                                <h3>₦75,000</h3>
+                                <p>Pending Commission</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                              
+                
+                
+                <!-- SERVICE REQUESTS & BOOKINGS -->
+                <div class="dashboard-section" id="requests-table">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Support Requests</h2>
+                            <p>Review customer and professional enquiries, complaints and reported issues.</p>
+                        </div>
+
+                        <a href="#requests-table">View All</a>
+                    </div>
+
+
+                    <div class="request-filters">
+                        <button class="filter-btn active" data-filter="all">All Requests</button>
+                        <button class="filter-btn" data-filter="open">Open</button>
+                        <button class="filter-btn" data-filter="progress">In Progress</button>
+                        <button class="filter-btn" data-filter="resolved">Resolved</button>
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table id="support-table">
+                            <thead>
+                                <tr>
+                                    <th>Ticket ID</th>
+                                    <th>Name</th>
+                                    <th>Account Type</th>
+                                    <th>Subject</th>
+                                    <th>Date Submitted</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr data-status="open">
+                                    <td>#SUP-0012</td>
+                                    <td>John Doe</td>
+                                    <td>Customer</td>
+                                    <td>Payment Issue</td>
+                                    <td>16 Dec 2026</td>
+                                    <td><span class="status pending">High</span></td>
+                                    <td><span class="status pending">Open</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="progress">
+                                    <td>#SUP-0011</td>
+                                    <td>Michael James</td>
+                                    <td>Professional</td>
+                                    <td>Account Verification</td>
+                                    <td>15 Dec 2026</td>
+                                    <td><span class="status completed">Normal</span></td>
+                                    <td><span class="status progress">In Progress</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="resolved">
+                                    <td>#SUP-0010</td>
+                                    <td>Sarah Williams</td>
+                                    <td>Customer</td>
+                                    <td>Booking Complaint</td>
+                                    <td>14 Dec 2026</td>
+                                    <td><span class="status completed">Normal</span></td>
+                                    <td><span class="status completed">Resolved</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+
+                                <tr data-status="open">
+                                    <td>#SUP-0009</td>
+                                    <td>Grace Johnson</td>
+                                    <td>Professional</td>
+                                    <td>Payment Delay</td>
+                                    <td>13 Dec 2026</td>
+                                    <td><span class="status pending">High</span></td>
+                                    <td><span class="status pending">Open</span></td>
+                                    <td><a href="#" class="request-view-btn">View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+                
+                                
+                
+                
+                <!-- REQUEST MANAGEMENT ACTIONS -->
+                <div class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Support Management Actions</h2>
+                            <p>Quickly access important service request management tasks.</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#support-table">
+                            <span>▤</span>
+                            <h3>View All Support Requests</h3>
+                            <p>Review all customer and professional support tickets.</p>
+                        </a>
+
+                        <a href="#support-table">
+                            <span>◷</span>
+                            <h3>Review Open Requests</h3>
+                            <p>Attend to unresolved enquiries and complaints.</p>
+                        </a>
+
+                        <a href="admin-requests.html">
+                            <span>⇄</span>
+                            <h3>View Customer Requests</h3>
+                            <p>Review customer service bookings and reported issues.</p>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/admin-support.js"></script>
+</body>
+</html>
