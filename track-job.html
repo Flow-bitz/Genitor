@@ -77,10 +77,27 @@
 
     </aside>
 
+    <!-- MOBILE SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
     <!-- Main Content -->
     <main class="dashboard-main">
 
         <header class="dashboard-header">
+
+            <button
+                type="button"
+                class="mobile-menu-toggle"
+                id="mobile-menu-toggle"
+                aria-label="Open navigation menu"
+                aria-controls="sidebar"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
             <div>
                 <h2>Track a Job</h2>
                 <p>Stay updated on the progress of your service request.</p>
@@ -247,5 +264,7 @@
 
 </div>
 
+
+<script src="js/dashboard-menu.js"></script>
 </body>
 </html>

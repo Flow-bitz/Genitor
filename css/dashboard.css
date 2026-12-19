@@ -2909,3 +2909,137 @@ td {
     }
 
 }
+
+
+
+/* =====================================
+   MOBILE SLIDE-OUT SIDEBAR
+===================================== */
+
+/* Menu Toggle Button */
+
+.mobile-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: #071B3B;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 19px;
+    height: 2px;
+    background: #FFD21F;
+    border-radius: 3px;
+}
+
+/* Sidebar Overlay */
+
+.sidebar-overlay {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    .dashboard-layout {
+        flex-direction: row;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    /* Keep the header accessible while scrolling */
+
+    .dashboard-header {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    /* Slide-out Sidebar */
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(290px, 85vw);
+        height: 100dvh;
+        padding: 25px 18px;
+        overflow-y: auto;
+        z-index: 1100;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        box-shadow: 5px 0 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+
+    /* Restore vertical navigation inside sidebar */
+
+    .sidebar-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .professional-nav .nav-links {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 5px;
+    }
+
+    .professional-nav .sidebar-link {
+        width: 100%;
+        flex: 1 1 auto;
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .sidebar-bottom {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-top: auto;
+        padding-top: 20px;
+    }
+
+    /* Dark Background Overlay */
+
+    .sidebar-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Prevent background scrolling while menu is open */
+
+    body.sidebar-open {
+        overflow: hidden;
+    }
+}
