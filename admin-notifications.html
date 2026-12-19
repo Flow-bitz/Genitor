@@ -111,12 +111,27 @@
 
         </aside>
 
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
         <!-- MAIN DASHBOARD -->
         <main class="dashboard-main">
 
             <!-- TOP BAR -->
             <header class="dashboard-header">
+
+                <button
+                    type="button"
+                    class="mobile-menu-toggle"
+                    id="mobile-menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-controls="sidebar"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
 
                 <div>
                     <h2>Notifications Management</h2>
@@ -464,6 +479,7 @@
 
 
     <script src="js/admin-notifications.js"></script>
+    <script src="js/dashboard-menu.js"></script>
 
 </body>
 </html>
