@@ -93,12 +93,29 @@
 
         </aside>
 
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
 
         <!-- MAIN DASHBOARD -->
         <main class="dashboard-main">
 
             <!-- Dashboard Header -->
             <header class="dashboard-header">
+
+                <button
+                    type="button"
+                    class="mobile-menu-toggle"
+                    id="mobile-menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-controls="sidebar"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
                 <div>
                     <h2>Professional Dashboard</h2>
                     <p>Manage your jobs and grow your business with Genitor.</p>
@@ -157,7 +174,7 @@
 
                     <div class="section-heading">
                         <h2>Recent Jobs</h2>
-                        <a href="professional-jobs.html">View All Jobs</a>
+                        <a href="professional-jobs.html" class="banner-btn">View All Jobs</a>
                     </div>
 
                     <div class="table-wrapper">
@@ -245,5 +262,6 @@
 
     </div>
 
+    <script src="js/dashboard-menu.js"></script>
 </body>
 </html>
